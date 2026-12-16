@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "Please consider citing our paper if you find this work useful in your research."
+type: software
+title: "ml-roundtrip"
+url: "https://github.com/apple/ml-roundtrip"
+authors:
+  - family-names: Suau
+    given-names: Xavier
+  - family-names: Ferrando
+    given-names: Alex
+  - family-names: Zappella
+    given-names: Luca
+  - family-names: Bengio
+    given-names: Samy
+preferred-citation:
+  type: conference-paper
+  title: "The Communication Bottleneck: A Round-Trip Study of Tree-Structured Expression Serialization in Language Models"
+  collection-title: "Advances in Neural Information Processing Systems (NeurIPS)"
+  year: 2026
+  url: "https://arxiv.org/abs/2609.21509"
+  authors:
+    - family-names: Suau
+      given-names: Xavier
+    - family-names: Ferrando
+      given-names: Alex
+    - family-names: Zappella
+      given-names: Luca
+    - family-names: Bengio
+      given-names: Samy
